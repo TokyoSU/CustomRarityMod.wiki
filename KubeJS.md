@@ -7,7 +7,8 @@ If you need minecraft rarity: "minecraft:common", "minecraft:uncommon", "minecra
 ```
 RarityJSEvents.register(event =>
 {
-    event.addRarity("raritymod.common", "white")
+// Creating new rarity:
+    event.addRarity("raritymod.common", "white") // Check the section (1) below.
     event.addRarity("raritymod.uncommon", "green")
 
 // Set a rarity to a specific item:
@@ -22,9 +23,9 @@ RarityJSEvents.register(event =>
 });
 ```
 
-you can create any rarity, color is hardcoded (use the name of the color): [Formatting_codes](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fminecraft.fandom.com%252fwiki%252fFormatting_codes)
-you can add translation through kubejs or through kubejs/assets, check the mod for more infos.
+1) Color is hardcoded to the minecraft formatting: [Formatting_codes](https://www.curseforge.com/linkout?remoteUrl=https%253a%252f%252fminecraft.fandom.com%252fwiki%252fFormatting_codes) be sure to avoid "material_" color, it could crash the game !
 
+2) you can add translation through kubejs or through kubejs/assets, check the mod for more infos.
 translation key is like that:
 'rarity.mod_name.rarity_name.name'
 some mod like lootbeams also need another translation key:
