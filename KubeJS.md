@@ -1,13 +1,15 @@
 # 1.20.1 and 1.20.4: Changed from configs to kubejs
 **_Other mods rarity is not supported (like avaritia and the cosmic rarity), you wont be able to use them with this mod !_**
 
-## Client Scripts
+## Startup Scripts
 
 If you need minecraft rarity: "minecraft:common", "minecraft:uncommon", "minecraft:rare" and "minecraft:epic".
-
 ```
-RarityJSEvents.clientRegister(event =>
+RarityJSEvents.register(event =>
 {
+    event.addRarity("raritymod.common", "white")
+    event.addRarity("raritymod.uncommon", "green")
+
 // Set a rarity to a specific item:
     event.setRarity('minecraft:apple', 'raritymod.uncommon')
     event.setRarity('minecraft:apple', 'minecraft:epic') // <- Using minecraft rarity.
@@ -17,16 +19,6 @@ RarityJSEvents.clientRegister(event =>
 
 // if you want all items a specific rarity (other command like setRarity or setRarityByMod take priority and will be used before this one):
    event.setDefaultRarity('raritymod.uncommon')
-})
-```
-
-## Startup Scripts
-
-```
-RarityJSEvents.startupRegister(event =>
-{
-    event.addRarity("raritymod.common", "white")
-    event.addRarity("raritymod.uncommon", "green")
 });
 ```
 
