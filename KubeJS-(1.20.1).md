@@ -1,7 +1,7 @@
 # 1.20.1: Changed from configs to kubejs
 **_Other mods rarity is not supported (like avaritia and the cosmic rarity), you wont be able to use them with this mod !_**
 
-## Startup Scripts
+# Startup Scripts Only:
 
 If you need minecraft rarity: "minecraft:common", "minecraft:uncommon", "minecraft:rare" and "minecraft:epic".
 ```
