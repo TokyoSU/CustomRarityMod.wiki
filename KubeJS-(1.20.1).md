@@ -30,3 +30,25 @@ translation key is like that:
 'rarity.mod_name.rarity_name.name'
 some mod like lootbeams also need another translation key:
 'mod_name.rarity_name'
+
+3a) Now in 1.0.6 these rarity is now included and support obscure_tooltips mod:
+
+- raritymod.common
+- raritymod.uncommon
+- raritymod.rare
+- raritymod.epic
+- raritymod.unique
+- raritymod.legendary
+- raritymod.mythic
+- raritymod.god
+
+3b) Color Respectively:
+
+- White
+- Green
+- Blue
+- Purple
+- Orange
+- Gold (Yellow)
+- Red
+- Red (But if obscure_tooltips is used, more effects is displayed).
