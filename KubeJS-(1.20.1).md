@@ -7,18 +7,18 @@ If you need minecraft rarity: "minecraft:common", "minecraft:uncommon", "minecra
 ```
 RarityJSEvents.register(event =>
 {
-// Creating new rarity:
+// 1) Creating new rarity:
     event.addRarity("raritymod.common", "white") // Check the section (1) below.
     event.addRarity("raritymod.uncommon", "green")
 
-// Set a rarity to a specific item:
+// 2a) Set a rarity to a specific item:
     event.setRarity('minecraft:apple', 'raritymod.uncommon')
     event.setRarity('minecraft:apple', 'minecraft:epic') // <- Using minecraft rarity.
 
-// if you want a whole mod to have this rarity.
+// 2b) if you want a whole mod to have this rarity.
    event.setRarityByMod('avaritia', 'minecraft:epic')
 
-// if you want all items a specific rarity (other command like setRarity or setRarityByMod take priority and will be used before this one):
+// 2c) if you want all items a specific rarity (other command like setRarity or setRarityByMod take priority and will be used before this one):
    event.setDefaultRarity('raritymod.uncommon')
 });
 ```
