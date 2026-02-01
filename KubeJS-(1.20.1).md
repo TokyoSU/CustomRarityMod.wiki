@@ -15,10 +15,13 @@ RarityJSEvents.register(event =>
     event.setRarity('minecraft:apple', 'raritymod.uncommon')
     event.setRarity('minecraft:apple', 'minecraft:epic') // <- Using minecraft rarity.
 
-// 2b) if you want a whole mod to have this rarity.
+// 2b) if you want a whole mod to have a specific rarity:
    event.setRarityByMod('avaritia', 'minecraft:epic')
 
-// 2c) if you want all items a specific rarity (other command like setRarity or setRarityByMod take priority and will be used before this one):
+// 2c) if you want a whole tag to have a specific rarity:
+   event.setRarityByTag('minecraft:logs', 'raritymod.uncommon')
+
+// 2d) if you want all items a specific rarity (other command like setRarity, setRarityByTag or setRarityByMod take priority and will be used before this one):
    event.setDefaultRarity('raritymod.uncommon')
 });
 ```
