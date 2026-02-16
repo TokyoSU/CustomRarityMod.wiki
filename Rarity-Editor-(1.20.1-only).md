@@ -1,4 +1,4 @@
-Coming up next version, the rarity editor allow to edit rarity directly in-game without any command,
+Coming up next version, the rarity editor allow to edit rarity directly in-game without any command inside a .js,
 Do a right click on any item and select a rarity through the list you created inside a startup .js or through this mod rarity.
 Then when your done, you can create a .js using this command:
 `/rarityjs export "your_filename"`
