@@ -24,7 +24,7 @@ RarityJSEvents.register(event =>
 // 2d) If you want a nbt tag to have a specific rarity:
    event.setRarityByNBT("minecraft:enchanted_book", "{StoredEnchantments:[{id:\"minecraft:sharpness\",lvl:5s}]}", "raritymod.god")
 
-// 2d) if you want all items a specific rarity (other command like setRarity, setRarityByTag or setRarityByMod take priority and will be used before this one):
+// 2e) if you want all items a specific rarity (other command like setRarity, setRarityByTag or setRarityByMod take priority and will be used before this one):
    event.setDefaultRarity('raritymod.uncommon')
 });
 ```
